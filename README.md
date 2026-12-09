@@ -16,10 +16,13 @@ My background in character rigging and CFX allows me to approach technical chall
 
 ### Selected Projects
 
-- **Preset Library** — A Maya-based preset management tool for CFX workflows.
-- **Tool Manager** — A customizable tool management interface for Maya.
-- **GeoCheckingTool** — Geometry naming validation for production pipelines.
-- **Point-to-Point Connector** — A Maya tool for creating point-based nConstraints.
+- **[Preset Library (Personal Version)](https://github.com/Momotaro0122/preset-library-personal)** — A Maya CFX preset management tool supporting deformer settings, weight maps, and animated preset blending.
+
+- **[Menu Editor (Personal Version)](https://github.com/Momotaro0122/menu-editor-personal)** — A customizable Maya menu management system for organizing Python and MEL tools.
+
+- **[CFX Swing Curve](https://github.com/Momotaro0122/cfx_swing_curve)** — A custom Maya plug-in implementing procedural curve and mesh deformation using the Maya Python API.
+
+- **[GeoCheckingTool](https://github.com/Momotaro0122/GeoCheckingTool)** — A Python-based geometry naming validation tool for production workflows.
 
 ### Links
 
