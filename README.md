@@ -27,6 +27,6 @@ My background in character rigging and CFX allows me to approach technical chall
 ### Links
 
 - [LinkedIn](https://www.linkedin.com/in/minghan-lee-3838111a1/)
-- [Portfolio](https://mart-in-3d.odoo.com/)
+- [Portfolio](https://momotaro0122.github.io/mart-in-3d-portfolio/)
 
 *Most of my professional development work takes place in private production environments. This GitHub profile showcases selected personal and publicly shareable technical projects.*
